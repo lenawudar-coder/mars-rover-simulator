@@ -1,0 +1,17 @@
+
+# Symulator wyprawy łazika marsjańskiego
+
+## Opis
+Program symuluje wyprawę łazika po dwuwymiarowym świecie.
+Gracz steruje ruchem łazika i zarządza energią.
+
+## Uruchomienie
+
+Wymagany Python 3.11.
+
+Uruchom program komendą:
+
+python main.py
+```
+
+To już wystarczy do oddania.
